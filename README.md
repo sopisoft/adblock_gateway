@@ -1,6 +1,6 @@
 # adblock_gateway
 
-ローカルの広告ブロックリストをCloudflare Gateway のリストにアップロードします．
+280blocker の広告ドメインリストを Cloudflare Gateway のリストに設定します．
 
 ## 使い方
 
