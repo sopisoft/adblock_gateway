@@ -1,0 +1,21 @@
+[package]
+name = "adblock_gateway"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+chrono = "0.4"
+dotenvy = "0.15"
+env_logger = "0.11"
+log = "0.4"
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json"] }
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1.49", features = ["macros", "rt-multi-thread", "fs"] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
